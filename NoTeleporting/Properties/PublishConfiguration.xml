@@ -1,0 +1,78 @@
+﻿<Publish>
+	<!--Id must be set in order to update existed mod. it is not required for publishing mod for the first time-->
+	<ModId Value="164096" />
+	<!--Name of the mod to display to players-->
+	<DisplayName Value="No Teleporting Continued" />
+	<!--Short description of the mod-->
+	<ShortDescription Value="New companies start empty and send their trucks out to buy what they need, and cims shop in person instead of goods teleporting home. Both parts switch on or off live in the options." />
+	<!--Long description of the mod. Single line or multi line. Supports minimal markdown subset-->
+	<!--LongDescription Value="No Teleporting (long description)" /-->
+	<LongDescription>
+# No Teleporting Continued
+
+A continuation of Fergusq's No Teleporting, updated to work on the current game version.
+
+**What it does**
+
+Companies and city services no longer spawn with starting resources. They have to buy them before they can start producing goods, so their trucks head out right away. The starting amounts can be set in the options (all 0 by default).
+
+In vanilla, when cims need goods from commercial stores, there is a chance the goods are simply teleported to them (online shopping). With Block online shopping on, cims always go to a store in person. Make sure you have adequate infrastructure in place to support the cims going out there shopping!
+
+**Options (Options, No Teleporting)**
+
+- **No Teleporting enabled** (on by default): switches the whole mod on or off while you play, no reload needed. Off means the game's own behavior, as if the mod weren't installed.
+- **Block online shopping** (on by default): turn it off if the extra shopping traffic is too much. Cims then shop online as in the base game, while new companies still start empty and send their trucks out right away.
+- Starting amounts for industrial companies, commercial companies and city services.
+
+Changes apply to companies that start after the change; companies that already started keep what they have.
+
+**Old saves**
+
+Old saves will have "homeless" companies that have already acquired their starting resources but haven't moved into any buildings yet. So you will still see some buildings spawn with starting resources on an old save. In time these companies are used up, new companies spawn, and the mod applies to them.
+
+**Game versions**
+
+The mod replaces three game systems with patched copies, and those copies only match one exact game version. So it only runs on game versions it has been ported to (currently 1.7.0f1). On any other version it stays inactive and the game runs as vanilla, instead of crashing. I update it after each game patch.
+
+**Under the hood**
+
+Replaces the game's ResourceBuyerSystem, CompanyInitializeSystem and ResourcesInitializeSystem with patched copies. Other mods that replace or patch these systems will conflict. Nothing is stored in your save; safe to add or remove at any time.
+
+***
+
+The original mod can be found here https://mods.paradoxplaza.com/mods/86510/Windows and all the credit goes to Fergusq!
+This mod just fixed the issues that caused the original mod to break so we can enjoy it again.
+You do not have to subscribe to the original mod, you should uninstall it.
+
+Source code (GPL-3.0, like the original): https://github.com/martin44448888/NoTeleportingContinued
+
+I did use AI to help narrow down the solution needed to make it work again.
+Note: Should the original author fix the original mod then I will remove this one.
+	</LongDescription>
+	<!--Thumbnail-->
+	<Thumbnail Value="Properties/Thumbnail.png" />
+	<!--Screenshot, can be set multiple times-->
+	<Screenshot Value="Properties/Screenshot.png" />
+	<!--Tag, can be set multiple times-->
+	<Tag Value="Code Mod" />
+	<!--Link to the forum post where the mod can be discussed-->
+	<ForumLink Value="https://forum.paradoxplaza.com/forum/threads/no-teleporting-continued.1953029/" />
+	<!--Version of the mod-->
+	<ModVersion Value="1.2" />
+	<!--Recommended version of the base game to use the mod-->
+	<GameVersion Value="1.7.*" />
+	<!--Dependency for the mod, can be set multiple times-->
+	<Dependency Id="" />
+	<!--Required DLC, can be set multiple times. Supported values are "Landmark Buildings", "San Fransisco Set", "Beach Properties", "Urban Promenades", "Modern Architecture"-->
+	<RequiredDLC Value="" />
+	<!--Change log for new version. Single line or multi line. Supports minimal markdown subset-->
+	<ChangeLog>
+- New option "No Teleporting enabled": switch the whole mod on or off while you play, no reload needed.
+- New option "Block online shopping" (on by default, same behavior as 1.1): turn it off to let cims shop online again as in the base game, while new companies still start empty and send their trucks out right away. Takes effect right away.
+	</ChangeLog>
+	<!--External link, can be set multiple times. supported types are "discord", "github", "youtube", "twitch", "x", "paypal", "patreon", "buymeacoffee", "kofi", "crowdin", "gitlab", "gofundme"-->
+	<ExternalLink Type="kofi" Url="https://ko-fi.com/martin44448888" />
+	<ExternalLink Type="github" Url="https://github.com/martin44448888/NoTeleportingContinued" />
+	<!--Supported values Public, Private, Unlisted-->
+	<AccessLevel Value="Public" />
+</Publish>
